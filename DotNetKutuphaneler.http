@@ -1,0 +1,6 @@
+@DotNetKutuphaneler_HostAddress = http://localhost:5262
+
+GET {{DotNetKutuphaneler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
